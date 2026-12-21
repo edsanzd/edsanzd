@@ -12,7 +12,7 @@ Analysis of 1.18 million London Fire Brigade incidents (2015–2025) and predict
 [Repository](https://github.com/edsanzd/london-fire-response)
 
 ### Handwritten text recognition (team MLOps project)
-Team project: an OCR system for handwritten text with a CNN model, a DVC pipeline, experiment tracking with MLflow, FastAPI services, Docker and monitoring. My part: unit tests for the data and model scripts, DVC pipeline updates and the MLflow tracking script.
+Team project, which I joined for its MLOps phase: an OCR system for handwritten text with a CNN model, a DVC pipeline, experiment tracking with MLflow, FastAPI services, Docker and monitoring. My part: unit tests and data preparation scripts, DVC pipeline updates and the MLflow tracking script.
 `Python` `unittest` `DVC` `MLflow`
 [Repository](https://github.com/edsanzd/OCR_Handwritting_MLOps)
 
