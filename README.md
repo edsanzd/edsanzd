@@ -12,8 +12,8 @@ Analysis of 1.18 million London Fire Brigade incidents (2015–2025) and predict
 [Repository](https://github.com/edsanzd/london-fire-response)
 
 ### Handwritten text recognition (team MLOps project)
-Team project: an OCR system for handwritten text with a deep learning model, experiment tracking and deployment. My part: unit tests, fixes to the training algorithms and notebooks, logging, and experiment tracking with MLflow on DagsHub.
-`Python` `MLflow` `DagsHub` `unittest`
+Team project: an OCR system for handwritten text with a CNN model, a DVC pipeline, experiment tracking with MLflow, FastAPI services, Docker and monitoring. My part: unit tests for the data and model scripts, DVC pipeline updates and the MLflow tracking script.
+`Python` `unittest` `DVC` `MLflow`
 [Repository](https://github.com/edsanzd/OCR_Handwritting_MLOps)
 
 ### Instacart grocery data analysis
