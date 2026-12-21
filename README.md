@@ -16,11 +16,6 @@ Team project: an OCR system for handwritten text with a CNN model, a DVC pipelin
 `Python` `unittest` `DVC` `MLflow`
 [Repository](https://github.com/edsanzd/OCR_Handwritting_MLOps)
 
-### Instacart grocery data analysis
-Analysis of 34M+ grocery orders to understand customer behaviour and sales patterns.
-`Python` `pandas`
-[Repository](https://github.com/edsanzd/Instacart-Grocery-Basket-Analysis-Python-)
-
 ## Tools
 - **Data:** Python (pandas, NumPy, scikit-learn, matplotlib), SQL (PostgreSQL), Tableau
 - **Engineering:** Git, GitHub Actions, pytest, Linux and Bash, MLflow
